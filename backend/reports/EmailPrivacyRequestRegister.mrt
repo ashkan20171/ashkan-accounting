@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2024.3.1" ReportName="EmailPrivacyRequestRegister" ReportAlias="Email Privacy Request Register" ReportDescription="Phase 46 starter report. Bind EmailPrivacyRequests data source in Stimulsoft Designer." ScriptLanguage="CSharp" ReportUnit="HundredthsOfInch">
+  <Dictionary><DataSources><DataSource Name="EmailPrivacyRequests" Alias="EmailPrivacyRequests" Columns="Id,CompanyId,RequesterEmail,RequestType,Status,SubmittedAtUtc,ResolvedAtUtc,ResolutionNote" /></DataSources></Dictionary>
+  <Pages><Page Name="Page1" PageWidth="21" PageHeight="29.7" Unit="Centimeters">
+    <Components>
+      <Text Name="Title" Text="Email Privacy Request Register" Left="0" Top="0" Width="19" Height="1" Font="Arial,14,Bold"/>
+      <Text Name="Subtitle" Text="Starter template — connect EmailPrivacyRequests in Stimulsoft Designer." Left="0" Top="1.2" Width="19" Height="0.7" Font="Arial,8"/>
+      <Text Name="Columns" Text="Requester | Type | Status | Submitted | Resolved | Resolution note" Left="0" Top="2.2" Width="19" Height="0.7" Font="Arial,8,Bold"/>
+      <DataBand Name="DataBand1" DataSourceName="EmailPrivacyRequests" Top="3" Height="0.8">
+        <Components>
+          <Text Name="Requester" Text="{EmailPrivacyRequests.RequesterEmail}" Left="0" Top="0" Width="4" Height="0.6" Font="Arial,7"/>
+          <Text Name="Type" Text="{EmailPrivacyRequests.RequestType}" Left="4" Top="0" Width="2.5" Height="0.6" Font="Arial,7"/>
+          <Text Name="Status" Text="{EmailPrivacyRequests.Status}" Left="6.5" Top="0" Width="2.5" Height="0.6" Font="Arial,7"/>
+          <Text Name="Submitted" Text="{EmailPrivacyRequests.SubmittedAtUtc}" Left="9" Top="0" Width="3" Height="0.6" Font="Arial,7"/>
+          <Text Name="Resolved" Text="{EmailPrivacyRequests.ResolvedAtUtc}" Left="12" Top="0" Width="3" Height="0.6" Font="Arial,7"/>
+          <Text Name="Resolution" Text="{EmailPrivacyRequests.ResolutionNote}" Left="15" Top="0" Width="4" Height="0.6" Font="Arial,7"/>
+        </Components>
+      </DataBand>
+    </Components>
+  </Page></Pages>
+</StiReport>

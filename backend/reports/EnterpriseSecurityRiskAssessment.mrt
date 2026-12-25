@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary isList="true" count="0" />
+  <ReportAlias>Enterprise Security Risk and Response</ReportAlias>
+  <ReportAuthor>Ashkan Accounting</ReportAuthor>
+  <ReportDescription>Starter template. Bind risk assessment, policy thresholds, incident and response action data in Stimulsoft Designer.</ReportDescription>
+  <ReportName>EnterpriseSecurityRiskAssessment</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Pages isList="true" count="0" />
+</StiSerializer>

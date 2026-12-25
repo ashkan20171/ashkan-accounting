@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<StiReport Version="2024.3.1" ReportName="SecurityAuditEventRegister" ReportAlias="Security Audit Event Register" ReportDescription="Phase 50 starter template; bind paged security-monitoring events in Stimulsoft Designer." ScriptLanguage="CSharp" ReportUnit="HundredthsOfInch">
+ <Dictionary><DataSources><DataSource Name="SecurityEvents" Alias="SecurityEvents" Columns="Id,CompanyId,ApprovalId,EventType,ActorUserId,Details,OccurredAtUtc" /></DataSources></Dictionary>
+ <Pages><Page Name="Page1" PageWidth="29.7" PageHeight="21" Unit="Centimeters"><Components>
+  <Text Name="Title" Text="Security Audit Event Register" Left="1" Top="1" Width="27" Height="1" Font="Arial, 18pt, style=Bold" />
+  <Text Name="Columns" Text="Occurred At | Event Type | Actor | Details" Left="1" Top="2.5" Width="27" Height="0.8" Font="Arial, 10pt, style=Bold" />
+  <Text Name="Hint" Text="Bind SecurityEvents and add a DataBand in Stimulsoft Designer." Left="1" Top="3.5" Width="27" Height="0.8" Font="Arial, 9pt" />
+ </Components></Page></Pages>
+</StiReport>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport xmlns="http://schemas.stimulsoft.com/report/2022">
+  <Dictionary><Databases/><DataSources/><Relations/><Variables/></Dictionary>
+  <Pages><Page Name="Page1" PageWidth="21" PageHeight="29.7">
+    <Components>
+      <Text Name="ReportTitle" Left="0" Top="0" Width="19" Height="1.2" Text="Workflow Policy Register" Font="Arial,12,Bold"/>
+      <Text Name="BindingNote" Left="0" Top="1.5" Width="19" Height="1.0" Text="Starter template - bind InAppNotifications, WorkflowPolicies and WorkflowAuditEvents in Stimulsoft Designer." Font="Arial,9"/>
+    </Components>
+  </Page></Pages>
+</StiReport>

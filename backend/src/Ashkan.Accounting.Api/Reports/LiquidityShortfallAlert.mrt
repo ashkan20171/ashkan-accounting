@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2026.4.5" type="Report" guid="9E12BA67967042F697AD89A47FD5F569">
+  <!-- Projected negative cash positions, minimum cash date and expected funding gap. Bind the CashFlowForecast API datasets in Stimulsoft Designer. -->
+</StiReport>

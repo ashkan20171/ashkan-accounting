@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2024.3.4" xmlns="http://stimulsoft.com/report">
+  <Dictionary><Databases/><DataSources/><Relations/><Variables/></Dictionary>
+  <Pages><Page Name="Page1" Orientation="Portrait" PageWidth="21" PageHeight="29.7" /></Pages>
+  <ReportInfo><Description>Bank Reconciliation Period - starter template; bind company-scoped API data in Stimulsoft Designer.</Description></ReportInfo>
+</StiReport>

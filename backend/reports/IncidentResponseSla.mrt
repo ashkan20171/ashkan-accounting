@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2024.4.1" calculationMode="Interpretation">
+ <Dictionary><DataSources><DataSource name="SocOperations" alias="SocOperations"><Column name="CompanyId" type="System.String" /><Column name="Title" type="System.String" /><Column name="Severity" type="System.String" /><Column name="Status" type="System.String" /><Column name="CreatedAtUtc" type="System.String" /><Column name="UpdatedAtUtc" type="System.String" /><Column name="ResolvedAtUtc" type="System.String" /></DataSource></DataSources></Dictionary>
+ <Pages><Page name="Page1" pageWidth="21" pageHeight="29.7"><Components>
+  <Text name="Title" text="Incident Response SLA" />
+  <Text name="Note" text="Starter template: bind SocOperations data in Stimulsoft Designer." />
+ </Components></Page></Pages>
+</StiReport>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2026.4.5" type="Report" guid="D04CFE527DC04D4C90BE8C0A6198EC85">
+  <!-- Base, optimistic and pessimistic scenario comparison for forecast liquidity. Bind the CashFlowForecast API datasets in Stimulsoft Designer. -->
+</StiReport>

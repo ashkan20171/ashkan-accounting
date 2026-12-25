@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2026.4.5" ReportName="EmailCampaignAudience">
+  <Dictionary />
+  <Pages><Page Name="Page1" PageWidth="21" PageHeight="29.7" Watermark="" /></Pages>
+  <!-- Starter shell: bind company-scoped campaign data and finish layout in Stimulsoft Designer. -->
+</StiReport>

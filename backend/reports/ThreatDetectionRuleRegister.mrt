@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2024.4.1" calculationMode="Interpretation">
+ <Dictionary><DataSources><DataSource name="ThreatDetection" alias="ThreatDetection"><Column name="CompanyId" type="System.String" /><Column name="Name" type="System.String" /><Column name="RuleType" type="System.String" /><Column name="Threshold" type="System.String" /><Column name="WindowMinutes" type="System.String" /><Column name="Severity" type="System.String" /><Column name="IsEnabled" type="System.String" /></DataSource></DataSources></Dictionary>
+ <Pages><Page name="Page1" pageWidth="21" pageHeight="29.7"><Components>
+  <Text name="Title" text="Threat Detection Rule Register" />
+  <Text name="Note" text="Starter template: bind ThreatDetection data in Stimulsoft Designer." />
+ </Components></Page></Pages>
+</StiReport>

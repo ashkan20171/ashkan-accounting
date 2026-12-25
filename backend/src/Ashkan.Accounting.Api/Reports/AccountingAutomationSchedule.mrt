@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2026.4.5" ReportName="AccountingAutomationSchedule" ReportAlias="Accounting Automation Schedule"><Dictionary><DataSources><DataSource Name="Data" Alias="Data" /></DataSources></Dictionary><Pages><Page Name="Page1"><Components><Text Name="Title" Text="Accounting Automation Schedule" /><Text Name="Note" Text="Bind the Data source to the matching API response in Stimulsoft Designer." /></Components></Page></Pages></StiReport>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2026.1" tool="Stimulsoft Reports">
+  <Dictionary><BusinessObjects><BusinessObject Name="TaxSummary" Alias="Tax Summary" /></BusinessObjects></Dictionary>
+  <ReportInfo><Name>TaxSummary</Name><Description>Starter report definition for Ashkan Accounting. Bind the TaxSummary business object to the authenticated company and fiscal-year query result before production use.</Description></ReportInfo>
+</StiReport>

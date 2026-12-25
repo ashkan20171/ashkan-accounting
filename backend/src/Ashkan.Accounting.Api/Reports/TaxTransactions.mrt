@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2026.1" tool="Stimulsoft Reports">
+  <Dictionary><BusinessObjects><BusinessObject Name="TaxTransactions" Alias="Tax Transactions Register" /></BusinessObjects></Dictionary>
+  <ReportInfo><Name>TaxTransactions</Name><Description>Starter report definition for Ashkan Accounting. Bind the TaxTransactions business object to the authenticated company and fiscal-year query result before production use.</Description></ReportInfo>
+</StiReport>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary isList="true" count="0" />
+  <ReportAlias>Security Incident SLA Operations</ReportAlias>
+  <ReportAuthor>Ashkan Accounting</ReportAuthor>
+  <ReportDescription>Starter report. Bind incident due dates, SLA policy, alert events and notification records in Stimulsoft Designer.</ReportDescription>
+  <ReportName>SecurityIncidentSlaOperations</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Pages isList="true" count="0" />
+</StiSerializer>

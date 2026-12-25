@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2026.4.5" type="Report" guid="612BCE578C6A47C784C36D5BF1F21430">
+  <!-- Cost center activity with debit, credit and net movement. Bind the matching ProjectCosting API response in Stimulsoft Designer. -->
+</StiReport>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+<Dictionary Ref="1" type="Dictionary"/>
+<Pages isList="true" count="1"><Page1 Ref="2" type="Page" isKey="true"><Name>Page1</Name><Alias>Page1</Alias><Guid>{a8770173-ba02-486e-b63a-3f836e0c8b46}</Guid><PageWidth>21</PageWidth><PageHeight>29.7</PageHeight></Page1></Pages>
+<ReportName>Bank Rule Evaluation Audit</ReportName><ReportAlias>Bank Rule Evaluation Audit</ReportAlias></StiSerializer>

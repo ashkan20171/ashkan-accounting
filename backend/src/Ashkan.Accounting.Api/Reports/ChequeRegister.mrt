@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2026.4.5" ReportName="ChequeRegister" ReportAlias="Cheque Register" ReportDescription="Ashkan Accounting cheque register report template">
+  <Dictionary Ref="1" type="Dictionary" isKey="true" />
+  <Pages isList="true" count="1">
+    <Page Ref="2" type="Page" isKey="true" Name="Page1" Margins="10,10,10,10">
+      <Components isList="true" count="2">
+        <Text Ref="3" type="Text" isKey="true" Name="Title" ClientRectangle="0,0,19,1" Text="دفتر ثبت چک‌ها | Cheque Register" HorAlignment="Center" />
+        <Text Ref="4" type="Text" isKey="true" Name="Note" ClientRectangle="0,1.3,19,0.8" Text="قالب اولیه؛ اتصال DataBand و Dataset در مرحله نهایی‌سازی گزارش انجام می‌شود." />
+      </Components>
+    </Page>
+  </Pages>
+</StiReport>

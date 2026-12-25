@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2024.3.4" ScriptLanguage="CSharp">
+  <Dictionary><BusinessObjects /></Dictionary>
+  <Pages><Page Name="Page1" PageWidth="21" PageHeight="29.7" /></Pages>
+  <ReportName>Trusted Device Register</ReportName>
+</StiReport>

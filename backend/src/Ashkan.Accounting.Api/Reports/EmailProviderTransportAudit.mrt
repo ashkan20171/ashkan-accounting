@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2026.4.5" ReportName="EmailProviderTransportAudit" ReportAlias="Email Provider Transport Audit">
+  <Dictionary><DataSources><DataSource Name="Data" Alias="Data" /></DataSources></Dictionary>
+  <Pages><Page Name="Page1"><Components>
+    <Text Name="Title" Text="Email Provider Transport Audit" />
+    <Text Name="Note" Text="Bind Data to the EmailDeliveries provider fields in Stimulsoft Designer." />
+  </Components></Page></Pages>
+</StiReport>

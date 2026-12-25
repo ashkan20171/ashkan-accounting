@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary isList="true" count="1"><BusinessObjects isList="true" count="0" /></Dictionary>
+  <ReportAlias>Income Statement</ReportAlias>
+  <ReportAuthor>Ashkan Accounting</ReportAuthor>
+  <ReportDescription>Income Statement template. Bind the matching company-scoped API dataset before production rendering.</ReportDescription>
+  <ReportName>IncomeStatement</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Pages isList="true" count="0" />
+</StiSerializer>

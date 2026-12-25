@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<StiReport Version="2024.3.1" ReportName="SecurityRiskOverview" ReportAlias="Security Risk Overview" ReportDescription="Phase 50 starter template. Bind the SecurityMonitoring overview response in Stimulsoft Designer." ScriptLanguage="CSharp" ReportUnit="HundredthsOfInch">
+ <Dictionary><DataSources><DataSource Name="RiskOverview" Alias="RiskOverview" Columns="PeriodDays,GeneratedAtUtc,TotalEvents,PendingApprovals,ExecutedOperations,RejectedRequests,HighRiskAlerts,MediumRiskAlerts" /></DataSources></Dictionary>
+ <Pages><Page Name="Page1" PageWidth="21" PageHeight="29.7" Unit="Centimeters"><Components>
+  <Text Name="Title" Text="Security Risk Overview" Left="1" Top="1" Width="18" Height="1" Font="Arial, 18pt, style=Bold" />
+  <Text Name="Subtitle" Text="Sensitive operation monitoring — bind RiskOverview data source" Left="1" Top="2.2" Width="18" Height="0.7" Font="Arial, 9pt" />
+  <Text Name="Metrics" Text="Total events: {RiskOverview.TotalEvents}\nPending approvals: {RiskOverview.PendingApprovals}\nExecuted operations: {RiskOverview.ExecutedOperations}\nRejected requests: {RiskOverview.RejectedRequests}\nHigh risk alerts: {RiskOverview.HighRiskAlerts}\nMedium risk alerts: {RiskOverview.MediumRiskAlerts}" Left="1" Top="4" Width="18" Height="5" Font="Arial, 11pt" />
+ </Components></Page></Pages>
+</StiReport>

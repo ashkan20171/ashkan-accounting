@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2026.4.5" ReportName="StockCard" ReportAlias="Stock Card" ReportDescription="Ashkan Accounting stock movement card">
+  <Dictionary><DataSources><DataSource Name="StockCard" Alias="StockCard" /></DataSources></Dictionary>
+  <Pages><Page Name="Page1" Orientation="Landscape"><Components>
+    <Text Name="Title" Text="کاردکس کالا / Stock Card" />
+    <Text Name="ProductName" Text="{StockCard.ProductName}" />
+    <Text Name="Sku" Text="{StockCard.Sku}" />
+    <Text Name="MovementDate" Text="{StockCard.MovementDate}" />
+    <Text Name="MovementType" Text="{StockCard.MovementType}" />
+    <Text Name="Reference" Text="{StockCard.Reference}" />
+    <Text Name="Inbound" Text="{StockCard.Inbound}" />
+    <Text Name="Outbound" Text="{StockCard.Outbound}" />
+    <Text Name="Balance" Text="{StockCard.Balance}" />
+  </Components></Page></Pages>
+</StiReport>

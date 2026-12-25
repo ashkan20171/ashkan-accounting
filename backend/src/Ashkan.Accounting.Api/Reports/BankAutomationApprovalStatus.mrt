@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiSerializer version="1.02" type="Net" application="StiReport"><Dictionary Ref="1" type="Dictionary"/>
+<Pages isList="true" count="1"><Page1 Ref="2" type="Page" isKey="true"><Name>Page1</Name><Alias>Page1</Alias><Guid>{ab4b260a-ce70-4100-807c-0c710e5cb359}</Guid><PageWidth>21</PageWidth><PageHeight>29.7</PageHeight></Page1></Pages>
+<ReportName>Bank Automation Approval Status</ReportName><ReportAlias>Bank Automation Approval Status</ReportAlias></StiSerializer>

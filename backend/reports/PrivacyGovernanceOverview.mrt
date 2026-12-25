@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2024.3.1" ReportName="PrivacyGovernanceOverview" ReportAlias="Privacy Governance Overview" ReportDescription="Phase 48 starter report. Bind PrivacyOverview data source in Stimulsoft Designer." ScriptLanguage="CSharp" ReportUnit="HundredthsOfInch">
+ <Dictionary><DataSources><DataSource Name="PrivacyOverview" Alias="PrivacyOverview" Columns="Metric,Category,Value,CalculatedAtUtc"/></DataSources></Dictionary>
+ <Pages><Page Name="Page1" PageWidth="21" PageHeight="29.7" Unit="Centimeters"><Components>
+  <Text Name="Title" Text="Privacy &amp; Data Governance Overview" Left="0" Top="0" Width="19" Height="1" Font="Arial,14,Bold"/>
+  <Text Name="Note" Text="Starter report — map the overview API response to PrivacyOverview in Stimulsoft Designer." Left="0" Top="1.2" Width="19" Height="0.7" Font="Arial,8"/>
+  <DataBand Name="DataBand1" DataSourceName="PrivacyOverview" Top="2.2" Height="0.8"><Components>
+   <Text Name="Metric" Text="{PrivacyOverview.Metric}" Left="0" Top="0" Width="6" Height="0.6" Font="Arial,8"/>
+   <Text Name="Category" Text="{PrivacyOverview.Category}" Left="6" Top="0" Width="5" Height="0.6" Font="Arial,8"/>
+   <Text Name="Value" Text="{PrivacyOverview.Value}" Left="11" Top="0" Width="3" Height="0.6" Font="Arial,8"/>
+   <Text Name="Calculated" Text="{PrivacyOverview.CalculatedAtUtc}" Left="14" Top="0" Width="5" Height="0.6" Font="Arial,8"/>
+  </Components></DataBand>
+ </Components></Page></Pages>
+</StiReport>

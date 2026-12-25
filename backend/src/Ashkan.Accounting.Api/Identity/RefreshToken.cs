@@ -1,0 +1,18 @@
+namespace Ashkan.Accounting.Api.Identity;
+
+public sealed class RefreshToken
+{
+    public Guid Id { get; set; } = Guid.NewGuid();
+    public Guid UserId { get; set; }
+    public AppUser User { get; set; } = null!;
+    public Guid? CompanyId { get; set; }
+    public string TokenHash { get; set; } = string.Empty;
+    public DateTime ExpiresAtUtc { get; set; }
+    public DateTime? RevokedAtUtc { get; set; }
+    public DateTime CreatedAtUtc { get; set; } = DateTime.UtcNow;
+    public DateTime? LastUsedAtUtc { get; set; }
+    public string? IpAddress { get; set; }
+    public string? UserAgent { get; set; }
+    public string? DeviceName { get; set; }
+    public bool IsActive => RevokedAtUtc is null && ExpiresAtUtc > DateTime.UtcNow;
+}

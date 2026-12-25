@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2026.4.5" ReportName="EmailRateLimitOperations">
+  <Dictionary />
+  <Pages><Page Name="Page1" PageWidth="21" PageHeight="29.7" Watermark="" /></Pages>
+  <!-- Starter shell: bind rate-limit slot and delivery metrics data; complete in Stimulsoft Designer. -->
+</StiReport>

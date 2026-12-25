@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2024.3.4" xmlns="http://stimulsoft.com/report">
+  <Dictionary><Databases/><DataSources/><Relations/><Variables/></Dictionary>
+  <Pages><Page Name="Page1" Orientation="Portrait" PageWidth="21" PageHeight="29.7" /></Pages>
+  <ReportInfo><Description>Foreign Exchange Differences - starter template; bind foreign amount, base amount, exchange rate, event type and linked journal entry in Stimulsoft Designer.</Description></ReportInfo>
+</StiReport>

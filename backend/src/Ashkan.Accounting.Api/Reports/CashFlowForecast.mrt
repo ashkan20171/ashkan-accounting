@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2026.4.5" type="Report" guid="5FCA02AD280944CC8A222479A89AB9AF">
+  <!-- Daily projected cash flow with opening balance, inflows, outflows and closing balance by currency. Bind the CashFlowForecast API datasets in Stimulsoft Designer. -->
+</StiReport>

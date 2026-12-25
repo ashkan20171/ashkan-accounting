@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2024.3.1" ReportName="DataRetentionExecutionAudit" ReportAlias="Data Retention Execution Audit" ReportDescription="Phase 47 starter template; bind DataRetentionExecutions in Stimulsoft Designer." ScriptLanguage="CSharp" ReportUnit="HundredthsOfInch">
+ <Dictionary><DataSources><DataSource Name="DataRetentionExecutions" Alias="DataRetentionExecutions" Columns="Id,CompanyId,DataCategory,CutoffUtc,RecordsAnonymized,ExecutedAtUtc,ExecutedByUserId,Operation"/></DataSources></Dictionary>
+ <Pages><Page Name="Page1" PageWidth="21" PageHeight="29.7" Unit="Centimeters"><Components>
+  <Text Name="Title" Text="Data Retention Execution Audit" Left="0" Top="0" Width="19" Height="1" Font="Arial,14,Bold"/>
+  <Text Name="Note" Text="Starter report — connect DataRetentionExecutions in Stimulsoft Designer." Left="0" Top="1.2" Width="19" Height="0.7" Font="Arial,8"/>
+  <DataBand Name="DataBand1" DataSourceName="DataRetentionExecutions" Top="2.2" Height="0.8"><Components>
+   <Text Name="Category" Text="{DataRetentionExecutions.DataCategory}" Left="0" Top="0" Width="3" Height="0.6" Font="Arial,7"/>
+   <Text Name="Cutoff" Text="{DataRetentionExecutions.CutoffUtc}" Left="3" Top="0" Width="4" Height="0.6" Font="Arial,7"/>
+   <Text Name="Count" Text="{DataRetentionExecutions.RecordsAnonymized}" Left="7" Top="0" Width="2" Height="0.6" Font="Arial,7"/>
+   <Text Name="Executed" Text="{DataRetentionExecutions.ExecutedAtUtc}" Left="9" Top="0" Width="4" Height="0.6" Font="Arial,7"/>
+   <Text Name="Operation" Text="{DataRetentionExecutions.Operation}" Left="13" Top="0" Width="5" Height="0.6" Font="Arial,7"/>
+  </Components></DataBand>
+ </Components></Page></Pages>
+</StiReport>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2024.3.1" ReportName="Bank Reconciliation Summary" ReportAlias="Bank Reconciliation Summary">
+  <Dictionary><Databases/><DataSources/><Relations/><Variables/></Dictionary>
+  <Pages><Page Name="Page1" PageWidth="21" PageHeight="29.7" Margins="1,1,1,1">
+    <Components>
+      <Text Name="Title" ClientRectangle="0,0,19,1" Text="Bank Reconciliation Summary" Font="Arial,12,Bold"/>
+      <Text Name="Description" ClientRectangle="0,1.2,19,1.5" Text="Statement totals, matched and unmatched line counts, and net statement movement per bank account." Font="Arial,9"/>
+      <Text Name="BindingNote" ClientRectangle="0,3,19,2" Text="Starter template: bind to the corresponding treasury and bank-reconciliation API datasets in Stimulsoft Designer." Font="Arial,8"/>
+    </Components>
+  </Page></Pages>
+</StiReport>

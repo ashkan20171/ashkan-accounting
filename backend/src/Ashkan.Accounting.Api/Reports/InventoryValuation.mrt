@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2026.4.5" ReportName="InventoryValuation" ReportAlias="Inventory Valuation" ReportDescription="Ashkan Accounting inventory valuation report">
+  <Dictionary><DataSources><DataSource Name="InventoryValuation" Alias="InventoryValuation" /></DataSources></Dictionary>
+  <Pages><Page Name="Page1" Orientation="Landscape"><Components>
+    <Text Name="Title" Text="گزارش ارزش موجودی انبار / Inventory Valuation" />
+    <Text Name="Company" Text="{InventoryValuation.CompanyName}" />
+    <Text Name="AsOfDate" Text="{InventoryValuation.AsOfDate}" />
+    <Text Name="Sku" Text="{InventoryValuation.Sku}" />
+    <Text Name="ProductName" Text="{InventoryValuation.ProductName}" />
+    <Text Name="Warehouse" Text="{InventoryValuation.WarehouseName}" />
+    <Text Name="Quantity" Text="{InventoryValuation.Quantity}" />
+    <Text Name="AverageCost" Text="{InventoryValuation.AverageCost}" />
+    <Text Name="InventoryValue" Text="{InventoryValuation.InventoryValue}" />
+  </Components></Page></Pages>
+</StiReport>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport Version="2026.4.5" ReportName="InventoryAccountingPosting" ReportAlias="Inventory Accounting Posting" ReportDescription="Ashkan Accounting - inventory movements linked to draft journal entries">
+  <Dictionary><DataSources><DataSource Name="InventoryPosting" Alias="Inventory Posting" /></DataSources></Dictionary>
+  <Pages><Page Name="Page1" Orientation="Landscape"><Components>
+    <Text Name="Title" Text="Inventory Accounting Posting / ثبت حسابداری انبار" />
+    <Text Name="Company" Text="{InventoryPosting.CompanyName}" />
+    <Text Name="FiscalYear" Text="{InventoryPosting.FiscalYearTitle}" />
+    <Text Name="MovementDate" Text="{InventoryPosting.MovementDate}" />
+    <Text Name="MovementReference" Text="{InventoryPosting.Reference}" />
+    <Text Name="Product" Text="{InventoryPosting.ProductName}" />
+    <Text Name="Quantity" Text="{InventoryPosting.Quantity}" />
+    <Text Name="TotalCost" Text="{InventoryPosting.TotalCost}" />
+    <Text Name="JournalNumber" Text="{InventoryPosting.JournalNumber}" />
+    <Text Name="JournalStatus" Text="{InventoryPosting.JournalStatus}" />
+  </Components></Page></Pages>
+</StiReport>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2026.4.5" type="Report" guid="86CB1D4E95494C6FA0B31B27915541CE">
+  <!-- Project and cost center allocation register across invoices, treasury and inventory postings. Bind API datasets in Stimulsoft Designer before production use. -->
+</StiReport>

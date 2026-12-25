@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StiReport version="2026.4.5" type="Report" guid="4D850CCC673042EDB9AA3CA37CF911AF">
+  <!-- Project profitability by project, revenue, expense, profit and margin. Bind the matching ProjectCosting API response in Stimulsoft Designer. -->
+</StiReport>
